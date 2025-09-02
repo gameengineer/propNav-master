@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+.virtual_documents/
+.spyproject/
+tmp/
+out/TXYZ.OUT.*
+!out/TXYZ.OUT.124*
+Ximg/
+*.pyc
+*\~
